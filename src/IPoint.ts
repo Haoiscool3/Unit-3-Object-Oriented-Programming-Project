@@ -6,6 +6,6 @@ export interface IPoint {
     /** y-value */
     y : number;
 
-    /** Calculates the distance to another point. */
+    /** A straight line distance calculation between 2 points. */
     calculateDistance(p2 : IPoint) : number;
 }

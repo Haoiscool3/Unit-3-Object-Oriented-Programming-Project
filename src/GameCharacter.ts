@@ -1,6 +1,6 @@
 import { Point } from "./Point.js";
 
-export class GameObject {
+export class GameCharacter {
     // The position of the object in the model.
     protected _xy : Point;
     // The width of the object in the model.

@@ -14,4 +14,7 @@ export class FireParticle extends Particle {
         this._vx *= 0.96;
         this._size *= 0.95;
     }
+
+    public draw(canvas: HTMLCanvasElement, ctx: CanvasRenderingContext2D): void {
+    }
 }

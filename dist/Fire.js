@@ -16,15 +16,14 @@ export class FireParticle extends Particle {
         const lifeRatio = Math.max(0, this._lifespan / this._maxLifespan);
         ctx.save();
         ctx.globalAlpha = lifeRatio;
-        // Transition from yellow-white core to orange/red tips
         if (lifeRatio > 0.6) {
-            ctx.fillStyle = "#ffea00"; // Bright yellow
+            ctx.fillStyle = "#ffea00";
         }
         else if (lifeRatio > 0.3) {
-            ctx.fillStyle = "#ff6d00"; // Orange
+            ctx.fillStyle = "#ff6d00";
         }
         else {
-            ctx.fillStyle = "#d50000"; // Deep red
+            ctx.fillStyle = "#d50000";
         }
         ctx.beginPath();
         ctx.arc(this._position.x, this._position.y, this._size, 0, Math.PI * 2);

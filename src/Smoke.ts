@@ -7,4 +7,9 @@ export class SmokeParticle extends Particle {
         super(x, y, vx, vy, size, lifespan);
     }
 
+    public override update(): void {
+        super.update();
+        this._size += 0.25;
+        this._vx += (Math.random() - 0.5) * 0.1;
+    }
 }

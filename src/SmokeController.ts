@@ -19,5 +19,16 @@ export class SmokeController implements Drawable {
 
             this._particles.push(new SmokeParticle(spawnX, spawnY, vx, vy));
         }
+
+        for (let i = this._particles.length - 1; i >= 0; i--) {
+            const p = this._particles[i]!;
+            p.update();
+
+            if (p.isDead()) {
+                this._particles.splice(i, 1);
+            } else {
+                p.draw(canvas, ctx);
+            }
+        }
     }
 }

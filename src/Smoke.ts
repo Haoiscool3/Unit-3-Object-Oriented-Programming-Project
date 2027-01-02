@@ -12,4 +12,12 @@ export class SmokeParticle extends Particle {
         this._size += 0.25;
         this._vx += (Math.random() - 0.5) * 0.1;
     }
+
+    public draw(canvas: HTMLCanvasElement, ctx: CanvasRenderingContext2D): void {
+        const lifeRatio = Math.max(0, this._lifespan / this._maxLifespan);
+
+        ctx.save();
+        ctx.globalAlpha = lifeRatio * 0.35;
+        ctx.fillStyle = "#6e6e6e";
+    }
 }

@@ -1,4 +1,5 @@
 import { IPoint } from "./IPoint.js";
+import { Drawable } from "./Drawable.js";
 
 // A point in 2D space.
 export class Point implements IPoint {

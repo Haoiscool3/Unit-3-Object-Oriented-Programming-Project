@@ -11,6 +11,9 @@ export class GameImage {
         this._width = width;
         this._height = height;
     }
+    getXY() { return this._position; }
+    getWidth() { return this._width; }
+    getHeight() { return this._height; }
     draw(canvas, ctx) {
         const image = this._imageLoader.getImage(this._filename);
         if (image !== null) {

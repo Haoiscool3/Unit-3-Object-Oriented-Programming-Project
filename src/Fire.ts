@@ -16,5 +16,7 @@ export class FireParticle extends Particle {
     }
 
     public draw(canvas: HTMLCanvasElement, ctx: CanvasRenderingContext2D): void {
+        const lifeRatio = Math.max(0, this._lifespan / this._maxLifespan);
+
     }
 }

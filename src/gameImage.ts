@@ -23,6 +23,10 @@ export class GameImage implements Drawable {
         this._height = height;
     }
 
+    public getXY() : Point { return this._position; }
+    public getWidth() : number { return this._width; }
+    public getHeight() : number { return this._height; }
+
     public draw(canvas: HTMLCanvasElement, ctx: CanvasRenderingContext2D): void {
         const image = this._imageLoader.getImage(this._filename);
 

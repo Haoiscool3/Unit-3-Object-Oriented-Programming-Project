@@ -23,7 +23,7 @@ export class ImageLoader {
         let allImages : HTMLImageElement[] = [];
 
         for (const anImage of this._imagesComplete.values()){
-            allImages.push(anImage);
+              allImages.push(anImage);
         }
 
         return allImages;

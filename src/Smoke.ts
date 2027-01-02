@@ -19,5 +19,10 @@ export class SmokeParticle extends Particle {
         ctx.save();
         ctx.globalAlpha = lifeRatio * 0.35;
         ctx.fillStyle = "#6e6e6e";
+
+        ctx.beginPath();
+        ctx.arc(this._position.x, this._position.y, this._size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
     }
 }
